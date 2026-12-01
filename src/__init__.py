@@ -1,0 +1,1 @@
+"""Funciones del Observatorio DataImpact."""
