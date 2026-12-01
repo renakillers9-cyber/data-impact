@@ -2,7 +2,9 @@
 
 Observatorio ciudadano construido en **Streamlit** para la Solemne 3 de Taller de Programación II. Compara las transferencias declaradas de residuos peligrosos de **2025** por región, comuna, sector de actividad y estado físico.
 
-**Estado de entrega:** implementación y 15 pruebas completas. El [repositorio en GitHub](https://github.com/renakillers9-cyber/data-impact) está publicado y sus archivos coinciden con la versión probada. Falta completar el despliegue en Streamlit Community Cloud para obtener la URL pública de la aplicación.
+**Aplicación publicada:** [Abrir DataImpact](https://dataimpact-residuos-chile.streamlit.app/).
+
+**Estado de entrega:** implementación, 15 pruebas y despliegue completos. El [repositorio en GitHub](https://github.com/renakillers9-cyber/data-impact) contiene la versión probada. El 1 de diciembre de 2026 se comprobaron en la app pública la consulta a la API, las tres pestañas, los gráficos, los filtros y la descarga CSV.
 
 ## 1. Ejecutar en tu computador
 
@@ -99,7 +101,7 @@ Se comprobó además la app en navegador con consulta real y la descarga de Anto
 
 ## 8. Publicar en GitHub y Streamlit Community Cloud
 
-Este es el paso que requiere acceso a tus cuentas. No necesitas claves de la API chilena.
+El despliegue ya está realizado en https://dataimpact-residuos-chile.streamlit.app/ con la rama `main`, `app.py` y Python 3.12. Estos pasos permiten reproducirlo en otra cuenta. No necesitas claves de la API chilena.
 
 1. En GitHub, crea un repositorio llamado `data-impact`. Para una entrega que el profesor pueda revisar, un repositorio público es la opción más sencilla.
 2. Sube **el contenido** de la carpeta `data_impact`, manteniendo `src`, `data`, `tests` y `.streamlit`. `app.py` y `requirements.txt` deben quedar en la raíz del repositorio. No subas el ZIP como único archivo ni subas `.venv`.

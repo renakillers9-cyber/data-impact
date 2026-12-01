@@ -1,6 +1,10 @@
 DATAIMPACT - SOLEMNE 3
 
-1. Descomprime el ZIP.
+APP PUBLICADA (no requiere instalacion):
+https://dataimpact-residuos-chile.streamlit.app/
+
+PARA EJECUTARLA EN TU COMPUTADOR:
+1. Descarga y descomprime el proyecto.
 2. Entra en la carpeta data_impact.
 3. Instala Python 3.12 si todavia no lo tienes.
 4. En Windows, abre iniciar_windows.bat.
@@ -17,6 +21,7 @@ https://chatgpt.com/space/page_5c4ba16e669881918a9b5d241b022a45
 IMPORTANTE PARA LA ENTREGA:
 La app esta implementada, probada y publicada en GitHub:
 https://github.com/renakillers9-cyber/data-impact
-Falta desplegarla en Streamlit Community Cloud para obtener el enlace
-de la app que pide el docente.
-Los pasos estan en la seccion 8 del README.md.
+Tambien esta publicada en Streamlit Community Cloud:
+https://dataimpact-residuos-chile.streamlit.app/
+Se verificaron la API, las tres pestanas, los graficos, los filtros
+y la descarga CSV el 1 de diciembre de 2026.
