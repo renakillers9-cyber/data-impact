@@ -15,7 +15,8 @@ PRESENTACION EDITABLE DE 5 DIAPOSITIVAS:
 https://chatgpt.com/space/page_5c4ba16e669881918a9b5d241b022a45
 
 IMPORTANTE PARA LA ENTREGA:
-La app esta implementada y probada localmente. Falta publicarla en tus
-cuentas de GitHub y Streamlit Community Cloud para obtener los dos enlaces
-que pide el docente. No entregues el ZIP como reemplazo de esos enlaces.
+La app esta implementada, probada y publicada en GitHub:
+https://github.com/renakillers9-cyber/data-impact
+Falta desplegarla en Streamlit Community Cloud para obtener el enlace
+de la app que pide el docente.
 Los pasos estan en la seccion 8 del README.md.
