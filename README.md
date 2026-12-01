@@ -2,7 +2,7 @@
 
 Observatorio ciudadano construido en **Streamlit** para la Solemne 3 de Taller de Programación II. Compara las transferencias declaradas de residuos peligrosos de **2025** por región, comuna, sector de actividad y estado físico.
 
-**Estado de entrega:** implementación y pruebas locales completas. La publicación del repositorio en GitHub y el despliegue en Streamlit Community Cloud requieren iniciar sesión en las cuentas del propietario. No hay todavía una URL pública verificada. Una vista previa local no reemplaza ese requisito de la rúbrica.
+**Estado de entrega:** implementación y 15 pruebas completas. El [repositorio en GitHub](https://github.com/renakillers9-cyber/data-impact) está publicado y sus archivos coinciden con la versión probada. Falta completar el despliegue en Streamlit Community Cloud para obtener la URL pública de la aplicación.
 
 ## 1. Ejecutar en tu computador
 
