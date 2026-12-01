@@ -7,7 +7,7 @@ Taller de Programación II
 
 Solemne 3
 
-30 de noviembre de 2026
+1 de diciembre de 2026
 
 Año de los datos analizados: 2025
 
@@ -34,7 +34,7 @@ Informe de arquitectura, metodología y resultados
 
 ### Resumen
 
-DataImpact transforma registros públicos de transferencias de residuos peligrosos en una aplicación de consulta territorial. El análisis utiliza el recurso de 2025 disponible en la API de datos.gob.cl. La descarga completa contiene 40.329 filas y la limpieza conserva 40.322, correspondientes a 668.157,659 toneladas. La aplicación ofrece filtros compartidos, tres gráficos, métricas comparables y descarga de la selección. La evidencia permite identificar concentraciones de volumen para orientar revisiones y solicitudes de información. No permite inferir exposición de las personas ni incumplimientos. El proyecto está implementado, probado y publicado en GitHub; la publicación de la aplicación en Streamlit Community Cloud sigue pendiente de acceso a la cuenta.
+DataImpact transforma registros públicos de transferencias de residuos peligrosos en una aplicación de consulta territorial. El análisis utiliza el recurso de 2025 disponible en la API de datos.gob.cl. La descarga completa contiene 40.329 filas y la limpieza conserva 40.322, correspondientes a 668.157,659 toneladas. La aplicación ofrece filtros compartidos, tres gráficos, métricas comparables y descarga de la selección. La evidencia permite identificar concentraciones de volumen para orientar revisiones y solicitudes de información. No permite inferir exposición de las personas ni incumplimientos. El proyecto está implementado, probado y publicado en GitHub y Streamlit Community Cloud. Se verificó la aplicación pública el 1 de diciembre de 2026.
 
 *Palabras clave:* datos abiertos, residuos peligrosos, Streamlit, análisis territorial.
 
@@ -220,19 +220,25 @@ DataImpact muestra la concentración del volumen declarado y permite descargar s
 
 La suite automatizada contiene 15 pruebas y se ejecutó correctamente con Python 3.12. Incluye conversiones numéricas, unidades, fechas, nulos, duplicados, casos de denominador cero, agrupación por establecimiento, lectura del CSV, paginación completa, rechazo de descargas incompletas, falla de red e integridad del respaldo. AppTest comprueba pestañas, filtros, restablecimiento de comuna y selecciones sin datos.
 
-También se consultó la API real y se revisaron en el navegador el resumen, el boxplot, la composición, la tabla y la descarga. El archivo descargado mantuvo la selección y el total esperado. Las pruebas automatizadas de red usan respuestas simuladas para que los resultados no dependan de la disponibilidad externa.
+El 1 de diciembre de 2026 se verificó la aplicación pública con la API en línea: las tres pestañas, los gráficos, el filtro regional y su restablecimiento. El CSV descargado de Antofagasta contiene 2.336 registros y suma 244.592,39 toneladas. Las pruebas automatizadas de red usan respuestas simuladas para que los resultados no dependan de la disponibilidad externa.
 
-### 6.2. Preparación de GitHub y Streamlit Community Cloud
+### 6.2. Configuración de GitHub y Streamlit Community Cloud
 
 El proyecto incluye app.py, la carpeta src, requirements.txt y .gitignore, además de la captura verificable y la documentación. Streamlit Community Cloud permite seleccionar un repositorio GitHub, su rama y el archivo principal de la aplicación; en la configuración avanzada se elige la versión de Python (Snowflake, s. f.-a).
 
-La configuración prevista es repositorio data-impact, rama main, archivo principal app.py en la raíz y Python 3.12. No se requieren secretos para consultar la API seleccionada. Si la carpeta completa se sube como subcarpeta, el archivo principal pasa a ser data_impact/app.py. El README detalla los pasos de instalación y publicación.
+El despliegue utiliza el repositorio renakillers9-cyber/data-impact, rama main, archivo principal app.py en la raíz y Python 3.12. No se requieren secretos para consultar la API seleccionada. Los 25 archivos del repositorio se compararon con la versión probada antes de publicar la aplicación.
 
 ### 6.3. Estado real de la entrega
 
-**El repositorio está publicado y sus archivos se verificaron contra la versión probada. El despliegue en Streamlit Community Cloud sigue pendiente de acceso y autorización.** Repositorio: [https://github.com/renakillers9-cyber/data-impact](https://github.com/renakillers9-cyber/data-impact). Todavía no hay una URL pública de la aplicación verificada.
+**La aplicación y el repositorio están publicados.** Los enlaces de entrega son:
 
-Antes de entregar al docente se deben publicar ambos recursos, verificar los controles en la URL final y actualizar este estado con los enlaces reales. La vista previa local y el ZIP no reemplazan el requisito de despliegue. También se debe abrir la app antes de la exposición para comprobar que el servicio esté activo. La defensa individual requiere ensayo y presentación del estudiante.
+**Aplicación:**
+[https://dataimpact-residuos-chile.streamlit.app/](https://dataimpact-residuos-chile.streamlit.app/)
+
+**Repositorio:**
+[https://github.com/renakillers9-cyber/data-impact](https://github.com/renakillers9-cyber/data-impact)
+
+El informe y el guion incorporan estos enlaces. Antes de exponer se debe abrir la aplicación para comprobar que el servicio esté activo. La defensa individual requiere ensayo y presentación del estudiante.
 
 
 ---

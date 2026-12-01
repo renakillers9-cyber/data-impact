@@ -17,7 +17,7 @@
 | Tercer gráfico mencionado en la rúbrica | Anillo de composición por estado físico | Hecho |
 | Métricas de impacto | Participación, diferencia de medias y concentración comunal | Hecho |
 | Tabla y descarga | CSV original o limpio con filtros | Hecho |
-| GitHub y URL Streamlit Community Cloud | Repositorio publicado; despliegue preparado | Falta Streamlit |
+| GitHub y URL Streamlit Community Cloud | Repositorio y aplicación publicados; enlaces en `ENTREGA.md` | Hecho |
 | Informe Times New Roman 11, 1,5, índice y APA 7 | `Informe_DataImpact.pdf` | Hecho |
 | Cohorte, utilidad y librerías justificadas | Informe, secciones 1 a 3 | Hecho |
 | Capturas, limpieza y conclusiones con datos | Informe, secciones 2, 4 y 5 | Hecho |

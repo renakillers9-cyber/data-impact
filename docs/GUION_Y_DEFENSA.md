@@ -22,7 +22,7 @@ Ensaya con cronómetro. El reparto propone un minuto por diapositiva; la velocid
 
 ## Diapositiva 5
 
-4:00 a 5:00. Como ejemplo, un equipo municipal o una organización vecinal puede comenzar revisando los datos de Antofagasta y Calama por su participación en el volumen declarado. Luego puede seleccionar Minería, estudiar la distribución entre establecimientos y descargar los registros para fundamentar una solicitud de antecedentes. La app facilita esa decisión inicial y deja visible su evidencia. Para decidir inversiones o emitir conclusiones sobre riesgos hacen falta otras fuentes, como capacidad de gestión, población y condiciones del territorio. En lo técnico, el proyecto contempla pruebas para conversiones, paginación, filtros, descargas y fallas de conexión. Si la API no responde, la interfaz informa que utiliza un respaldo real. El resultado es una herramienta reproducible que transforma información pública en preguntas concretas y verificables sobre la gestión de residuos. Estado de entrega: implementación y pruebas locales terminadas; publicación en GitHub y Streamlit Community Cloud pendiente de acceso a las cuentas. Fuente: elaboración propia a partir del análisis de la captura y del código.
+4:00 a 5:00. Como ejemplo, un equipo municipal o una organización vecinal puede comenzar revisando los datos de Antofagasta y Calama por su participación en el volumen declarado. Luego puede seleccionar Minería, estudiar la distribución entre establecimientos y descargar los registros para fundamentar una solicitud de antecedentes. La app facilita esa decisión inicial y deja visible su evidencia. Para decidir inversiones o emitir conclusiones sobre riesgos hacen falta otras fuentes, como capacidad de gestión, población y condiciones del territorio. En lo técnico, el proyecto contempla pruebas para conversiones, paginación, filtros, descargas y fallas de conexión. Si la API no responde, la interfaz informa que utiliza un respaldo real. El resultado es una herramienta reproducible que transforma información pública en preguntas concretas y verificables sobre la gestión de residuos. Estado de entrega: implementación, pruebas y publicación en GitHub y Streamlit Community Cloud terminadas. La aplicación pública se verificó el 1 de diciembre de 2026. Fuente: elaboración propia a partir del análisis de la captura y del código.
 
 ## Preguntas para practicar
 
@@ -56,9 +56,11 @@ Ensaya con cronómetro. El reparto propone un minuto por diapositiva; la velocid
 
 **¿Cuántas pruebas hay?** Quince. Incluyen casos de limpieza, cero en denominadores, paginación incompleta, fallas, filtros y descarga. Además se comprobó la descarga real desde el navegador.
 
-**¿Qué queda para entregar los enlaces?** Subir este proyecto al GitHub del propietario y desplegar app.py en Streamlit Community Cloud con Python 3.12. No se afirma que ya esté publicado.
+**¿Dónde se consulta la aplicación y su código?** La app está en https://dataimpact-residuos-chile.streamlit.app/ y el código en https://github.com/renakillers9-cyber/data-impact. El despliegue usa la rama main, app.py y Python 3.12.
 
 ## Demostración sugerida
+
+Aplicación pública: https://dataimpact-residuos-chile.streamlit.app/
 
 1. Abre Resumen Ejecutivo con todas las regiones.
 2. Elige Antofagasta: 244.592,39 t y 36,6 % del total comparable.
