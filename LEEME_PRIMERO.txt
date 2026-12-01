@@ -1,0 +1,21 @@
+DATAIMPACT - SOLEMNE 3
+
+1. Descomprime el ZIP.
+2. Entra en la carpeta data_impact.
+3. Instala Python 3.12 si todavia no lo tienes.
+4. En Windows, abre iniciar_windows.bat.
+5. Espera la instalacion inicial. Se abrira la app en el navegador.
+
+Para cerrarla, presiona Ctrl+C en la ventana de comandos.
+El README.md explica la fuente, los calculos, las pruebas y el despliegue.
+El informe esta en docs/Informe_DataImpact.pdf.
+El guion y las preguntas para defender el trabajo estan en docs/GUION_Y_DEFENSA.md.
+
+PRESENTACION EDITABLE DE 5 DIAPOSITIVAS:
+https://chatgpt.com/space/page_5c4ba16e669881918a9b5d241b022a45
+
+IMPORTANTE PARA LA ENTREGA:
+La app esta implementada y probada localmente. Falta publicarla en tus
+cuentas de GitHub y Streamlit Community Cloud para obtener los dos enlaces
+que pide el docente. No entregues el ZIP como reemplazo de esos enlaces.
+Los pasos estan en la seccion 8 del README.md.
